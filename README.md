@@ -13,7 +13,7 @@ the same in the v0.22.2 release, which runs on the kind stand with Tekton
 Pipelines v1.19.0. The header of `BuildRunExecutor.tla` maps each step to a
 line of the code. The Tekton side is in [../tekton-tla](../tekton-tla).
 
-Nothing here has been reported upstream yet.
+Reported in [shipwright-io/build#2467](https://github.com/shipwright-io/build/issues/2467) (overview) and, one per finding below, [#2464](https://github.com/shipwright-io/build/issues/2464), [#2465](https://github.com/shipwright-io/build/issues/2465), [#2466](https://github.com/shipwright-io/build/issues/2466).
 
 | # | Finding | Model (cfg) | Go test | kind |
 |---|---|---|---|---|
