@@ -1,0 +1,243 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 93 and seed -8049760026971412137 with 14 workers on 14 cores with 2670MB heap and 64MB offheap memory [pid: 1] (Linux 7.2.12-orbstack-00394-gbecdd6130068 aarch64, Eclipse Adoptium 21.0.13.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file /spec/BuildRunExecutor.tla
+Parsing file /tmp/Naturals.tla
+Parsing file /tmp/Sequences.tla
+Parsing file /tmp/FiniteSets.tla
+Parsing file /tmp/TLC.tla
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module BuildRunExecutor
+Starting... (2026-12-16 16:25:34)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-16 16:25:35.
+Error: Invariant NotCanceled is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ lbr = [null |-> TRUE]
+/\ pc = "idle"
+/\ lrun = 0
+/\ exLog = <<<<>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 0
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 0
+
+State 2: <SyncBr line 147, col 5 to line 151, col 87 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "idle"
+/\ lrun = 0
+/\ exLog = <<<<>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {99}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 1
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 0
+
+State 3: <Dequeue line 201, col 5 to line 206, col 86 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "get"
+/\ lrun = 0
+/\ exLog = <<<<>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 1
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 99
+
+State 4: <Cancel line 164, col 5 to line 166, col 95 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "get"
+/\ lrun = 0
+/\ exLog = <<<<>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 1
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> TRUE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 99
+
+State 5: <SyncBr line 147, col 5 to line 151, col 87 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "get"
+/\ lrun = 0
+/\ exLog = <<<<>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {99}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 2
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> TRUE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 99
+
+State 6: <Get line 216, col 5 to line 224, col 87 of module BuildRunExecutor>
+/\ lbr = [ rv |-> 2,
+  canceled |-> TRUE,
+  spec |-> FALSE,
+  exec |-> 0,
+  trName |-> 0,
+  completed |-> FALSE,
+  cond |-> "None" ]
+/\ pc = "live"
+/\ lrun = 0
+/\ exLog = <<<<>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {99}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 2
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> TRUE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 99
+
+State 7: <Live line 228, col 5 to line 234, col 85 of module BuildRunExecutor>
+/\ lbr = [ rv |-> 2,
+  canceled |-> TRUE,
+  spec |-> FALSE,
+  exec |-> 0,
+  trName |-> 0,
+  completed |-> FALSE,
+  cond |-> "None" ]
+/\ pc = "create"
+/\ lrun = 0
+/\ exLog = <<<<>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {99}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 2
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> TRUE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 99
+
+State 8: <CreateBranch line 238, col 5 to line 248, col 63 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "idle"
+/\ lrun = 0
+/\ exLog = <<<<>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {99}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 2
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> TRUE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 3,
+     canceled |-> TRUE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> TRUE,
+     cond |-> "Canceled" ] >>
+/\ key = 0
+
+330 states generated, 157 distinct states found, 58 states left on queue.
+The depth of the complete state graph search is 11.
+The average outdegree of the complete state graph is 2 (minimum is 0, the maximum 6 and the 95th percentile is 4).
+Finished in 00s at (2026-12-16 16:25:35)

@@ -1,0 +1,1090 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 126 and seed -1958596649840246195 with 14 workers on 14 cores with 2670MB heap and 64MB offheap memory [pid: 1] (Linux 7.2.12-orbstack-00394-gbecdd6130068 aarch64, Eclipse Adoptium 21.0.13.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file /spec/BuildRunExecutor.tla
+Parsing file /tmp/Naturals.tla
+Parsing file /tmp/Sequences.tla
+Parsing file /tmp/FiniteSets.tla
+Parsing file /tmp/TLC.tla
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module BuildRunExecutor
+Starting... (2026-12-16 16:25:16)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-16 16:25:16.
+Error: Invariant CanceledMeansNoImage is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ lbr = [null |-> TRUE]
+/\ pc = "idle"
+/\ lrun = 0
+/\ exLog = <<<<>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 0
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 0
+
+State 2: <SyncBr line 147, col 5 to line 151, col 87 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "idle"
+/\ lrun = 0
+/\ exLog = <<<<>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {99}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 1
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 0
+
+State 3: <Dequeue line 201, col 5 to line 206, col 86 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "get"
+/\ lrun = 0
+/\ exLog = <<<<>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 1
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 99
+
+State 4: <Get line 216, col 5 to line 224, col 87 of module BuildRunExecutor>
+/\ lbr = [ rv |-> 1,
+  canceled |-> FALSE,
+  spec |-> FALSE,
+  exec |-> 0,
+  trName |-> 0,
+  completed |-> FALSE,
+  cond |-> "None" ]
+/\ pc = "create"
+/\ lrun = 0
+/\ exLog = <<<<>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 1
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 99
+
+State 5: <CreateBranch line 238, col 5 to line 248, col 63 of module BuildRunExecutor>
+/\ lbr = [ rv |-> 1,
+  canceled |-> FALSE,
+  spec |-> FALSE,
+  exec |-> 0,
+  trName |-> 0,
+  completed |-> FALSE,
+  cond |-> "None" ]
+/\ pc = "createEx"
+/\ lrun = 0
+/\ exLog = <<<<>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 2
+/\ queue = {}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 1
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 99
+
+State 6: <CreateEx line 252, col 5 to line 264, col 58 of module BuildRunExecutor>
+/\ lbr = [ rv |-> 1,
+  canceled |-> FALSE,
+  spec |-> FALSE,
+  exec |-> 0,
+  trName |-> 0,
+  completed |-> FALSE,
+  cond |-> "None" ]
+/\ pc = "record"
+/\ lrun = 1
+/\ exLog = <<<<[st |-> "Pending", cancelReq |-> FALSE, prog |-> 0]>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 2
+/\ queue = {}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 1
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 99
+
+State 7: <SyncEx line 154, col 5 to line 158, col 87 of module BuildRunExecutor>
+/\ lbr = [ rv |-> 1,
+  canceled |-> FALSE,
+  spec |-> FALSE,
+  exec |-> 0,
+  trName |-> 0,
+  completed |-> FALSE,
+  cond |-> "None" ]
+/\ pc = "record"
+/\ lrun = 1
+/\ exLog = <<<<[st |-> "Pending", cancelReq |-> FALSE, prog |-> 0]>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 2
+/\ queue = {1}
+/\ exSeen = <<1, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 1
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 99
+
+State 8: <Record line 268, col 5 to line 278, col 63 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "idle"
+/\ lrun = 0
+/\ exLog = <<<<[st |-> "Pending", cancelReq |-> FALSE, prog |-> 0]>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {1}
+/\ exSeen = <<1, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 1
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 3,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 0
+
+State 9: <Dequeue line 201, col 5 to line 206, col 86 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "get"
+/\ lrun = 0
+/\ exLog = <<<<[st |-> "Pending", cancelReq |-> FALSE, prog |-> 0]>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<1, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 1
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 3,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 1
+
+State 10: <Get line 216, col 5 to line 224, col 87 of module BuildRunExecutor>
+/\ lbr = [ rv |-> 1,
+  canceled |-> FALSE,
+  spec |-> FALSE,
+  exec |-> 0,
+  trName |-> 0,
+  completed |-> FALSE,
+  cond |-> "None" ]
+/\ pc = "exists"
+/\ lrun = 1
+/\ exLog = <<<<[st |-> "Pending", cancelReq |-> FALSE, prog |-> 0]>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<1, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 1
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 3,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 1
+
+State 11: <ExistsCancel line 286, col 5 to line 295, col 63 of module BuildRunExecutor>
+/\ lbr = [ rv |-> 1,
+  canceled |-> FALSE,
+  spec |-> FALSE,
+  exec |-> 0,
+  trName |-> 0,
+  completed |-> FALSE,
+  cond |-> "None" ]
+/\ pc = "sync"
+/\ lrun = 1
+/\ exLog = <<<<[st |-> "Pending", cancelReq |-> FALSE, prog |-> 0]>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<1, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 1
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 3,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 1
+
+State 12: <ExistsSync line 299, col 5 to line 310, col 63 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "idle"
+/\ lrun = 0
+/\ exLog = <<<<[st |-> "Pending", cancelReq |-> FALSE, prog |-> 0]>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<1, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 1
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 3,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 0
+
+State 13: <SyncBr line 147, col 5 to line 151, col 87 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "idle"
+/\ lrun = 0
+/\ exLog = <<<<[st |-> "Pending", cancelReq |-> FALSE, prog |-> 0]>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<1, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 2
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 3,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 0
+
+State 14: <TStart line 178, col 5 to line 180, col 95 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "idle"
+/\ lrun = 0
+/\ exLog = << << [st |-> "Pending", cancelReq |-> FALSE, prog |-> 0],
+      [st |-> "Running", cancelReq |-> FALSE, prog |-> 0] >>,
+   <<>>,
+   <<>> >>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<1, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 2
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 3,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 0
+
+State 15: <SyncBr line 147, col 5 to line 151, col 87 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "idle"
+/\ lrun = 0
+/\ exLog = << << [st |-> "Pending", cancelReq |-> FALSE, prog |-> 0],
+      [st |-> "Running", cancelReq |-> FALSE, prog |-> 0] >>,
+   <<>>,
+   <<>> >>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<1, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 3
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 3,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 0
+
+State 16: <SyncEx line 154, col 5 to line 158, col 87 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "idle"
+/\ lrun = 0
+/\ exLog = << << [st |-> "Pending", cancelReq |-> FALSE, prog |-> 0],
+      [st |-> "Running", cancelReq |-> FALSE, prog |-> 0] >>,
+   <<>>,
+   <<>> >>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {1}
+/\ exSeen = <<2, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 3
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 3,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 0
+
+State 17: <Dequeue line 201, col 5 to line 206, col 86 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "get"
+/\ lrun = 0
+/\ exLog = << << [st |-> "Pending", cancelReq |-> FALSE, prog |-> 0],
+      [st |-> "Running", cancelReq |-> FALSE, prog |-> 0] >>,
+   <<>>,
+   <<>> >>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<2, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 3
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 3,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 1
+
+State 18: <Get line 216, col 5 to line 224, col 87 of module BuildRunExecutor>
+/\ lbr = [ rv |-> 3,
+  canceled |-> FALSE,
+  spec |-> TRUE,
+  exec |-> 1,
+  trName |-> 0,
+  completed |-> FALSE,
+  cond |-> "None" ]
+/\ pc = "exists"
+/\ lrun = 1
+/\ exLog = << << [st |-> "Pending", cancelReq |-> FALSE, prog |-> 0],
+      [st |-> "Running", cancelReq |-> FALSE, prog |-> 0] >>,
+   <<>>,
+   <<>> >>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<2, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 3
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 3,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 1
+
+State 19: <ExistsCancel line 286, col 5 to line 295, col 63 of module BuildRunExecutor>
+/\ lbr = [ rv |-> 3,
+  canceled |-> FALSE,
+  spec |-> TRUE,
+  exec |-> 1,
+  trName |-> 0,
+  completed |-> FALSE,
+  cond |-> "None" ]
+/\ pc = "sync"
+/\ lrun = 1
+/\ exLog = << << [st |-> "Pending", cancelReq |-> FALSE, prog |-> 0],
+      [st |-> "Running", cancelReq |-> FALSE, prog |-> 0] >>,
+   <<>>,
+   <<>> >>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<2, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 3
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 3,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 1
+
+State 20: <ExistsSync line 299, col 5 to line 310, col 63 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "idle"
+/\ lrun = 0
+/\ exLog = << << [st |-> "Pending", cancelReq |-> FALSE, prog |-> 0],
+      [st |-> "Running", cancelReq |-> FALSE, prog |-> 0] >>,
+   <<>>,
+   <<>> >>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<2, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 3
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 3,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 4,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "Unknown" ] >>
+/\ key = 0
+
+State 21: <TFinish line 188, col 5 to line 190, col 95 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "idle"
+/\ lrun = 0
+/\ exLog = << << [st |-> "Pending", cancelReq |-> FALSE, prog |-> 0],
+      [st |-> "Running", cancelReq |-> FALSE, prog |-> 0],
+      [st |-> "Succeeded", cancelReq |-> FALSE, prog |-> 0] >>,
+   <<>>,
+   <<>> >>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<2, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 3
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 3,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 4,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "Unknown" ] >>
+/\ key = 0
+
+State 22: <SyncBr line 147, col 5 to line 151, col 87 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "idle"
+/\ lrun = 0
+/\ exLog = << << [st |-> "Pending", cancelReq |-> FALSE, prog |-> 0],
+      [st |-> "Running", cancelReq |-> FALSE, prog |-> 0],
+      [st |-> "Succeeded", cancelReq |-> FALSE, prog |-> 0] >>,
+   <<>>,
+   <<>> >>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<2, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 4
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 3,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 4,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "Unknown" ] >>
+/\ key = 0
+
+State 23: <Cancel line 164, col 5 to line 166, col 95 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "idle"
+/\ lrun = 0
+/\ exLog = << << [st |-> "Pending", cancelReq |-> FALSE, prog |-> 0],
+      [st |-> "Running", cancelReq |-> FALSE, prog |-> 0],
+      [st |-> "Succeeded", cancelReq |-> FALSE, prog |-> 0] >>,
+   <<>>,
+   <<>> >>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<2, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 4
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 3,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 4,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "Unknown" ],
+   [ rv |-> 5,
+     canceled |-> TRUE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "Unknown" ] >>
+/\ key = 0
+
+State 24: <SyncBr line 147, col 5 to line 151, col 87 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "idle"
+/\ lrun = 0
+/\ exLog = << << [st |-> "Pending", cancelReq |-> FALSE, prog |-> 0],
+      [st |-> "Running", cancelReq |-> FALSE, prog |-> 0],
+      [st |-> "Succeeded", cancelReq |-> FALSE, prog |-> 0] >>,
+   <<>>,
+   <<>> >>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {99}
+/\ exSeen = <<2, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 5
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 3,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 4,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "Unknown" ],
+   [ rv |-> 5,
+     canceled |-> TRUE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "Unknown" ] >>
+/\ key = 0
+
+State 25: <Dequeue line 201, col 5 to line 206, col 86 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "get"
+/\ lrun = 0
+/\ exLog = << << [st |-> "Pending", cancelReq |-> FALSE, prog |-> 0],
+      [st |-> "Running", cancelReq |-> FALSE, prog |-> 0],
+      [st |-> "Succeeded", cancelReq |-> FALSE, prog |-> 0] >>,
+   <<>>,
+   <<>> >>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<2, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 5
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 3,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 4,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "Unknown" ],
+   [ rv |-> 5,
+     canceled |-> TRUE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "Unknown" ] >>
+/\ key = 99
+
+State 26: <Get line 216, col 5 to line 224, col 87 of module BuildRunExecutor>
+/\ lbr = [ rv |-> 5,
+  canceled |-> TRUE,
+  spec |-> TRUE,
+  exec |-> 1,
+  trName |-> 0,
+  completed |-> FALSE,
+  cond |-> "Unknown" ]
+/\ pc = "create"
+/\ lrun = 0
+/\ exLog = << << [st |-> "Pending", cancelReq |-> FALSE, prog |-> 0],
+      [st |-> "Running", cancelReq |-> FALSE, prog |-> 0],
+      [st |-> "Succeeded", cancelReq |-> FALSE, prog |-> 0] >>,
+   <<>>,
+   <<>> >>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<2, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 5
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 3,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 4,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "Unknown" ],
+   [ rv |-> 5,
+     canceled |-> TRUE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "Unknown" ] >>
+/\ key = 99
+
+State 27: <CreateBranch line 238, col 5 to line 248, col 63 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "idle"
+/\ lrun = 0
+/\ exLog = << << [st |-> "Pending", cancelReq |-> FALSE, prog |-> 0],
+      [st |-> "Running", cancelReq |-> FALSE, prog |-> 0],
+      [st |-> "Succeeded", cancelReq |-> FALSE, prog |-> 0] >>,
+   <<>>,
+   <<>> >>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<2, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 5
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 3,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 4,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "Unknown" ],
+   [ rv |-> 5,
+     canceled |-> TRUE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "Unknown" ],
+   [ rv |-> 6,
+     canceled |-> TRUE,
+     spec |-> TRUE,
+     exec |-> 1,
+     trName |-> 0,
+     completed |-> TRUE,
+     cond |-> "Canceled" ] >>
+/\ key = 0
+
+4379 states generated, 2060 distinct states found, 170 states left on queue.
+The depth of the complete state graph search is 31.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 5 and the 95th percentile is 3).
+Finished in 00s at (2026-12-16 16:25:16)

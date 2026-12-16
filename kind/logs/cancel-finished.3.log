@@ -1,0 +1,8 @@
+17:32:52 running: BuildRun Unknown Running, TaskRun br-gjfxb Unknown Running
+17:32:52 controller scaled to 0
+17:33:11 TaskRun br-gjfxb True Succeeded, BuildRun Unknown Running
+17:33:11 BuildRun canceled by the user
+17:33:22 controller back
+17:34:22 BuildRun Unknown Running completionTime=
+controller errors 'failed to cancel executor' in the last 60 s: 14
+{"level":"error","ts":"2026-12-16T16:33:28Z","msg":"Reconciler error","controller":"buildrun-controller","object":{"name":"br-gjfxb","namespace":"tla-shp"},"namespace":"tla-shp","name":"br-gjfxb","reconcileID":"f5ce1a04-5f0a-4aed-a5af-493127f5f818","error":"failed to cancel executor: admission webhook \"validation.webhook.pipeline.tekton.dev\" denied the request: validation failed: invalid value: 

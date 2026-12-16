@@ -1,0 +1,333 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 109 and seed -8640023211267032875 with 14 workers on 14 cores with 2670MB heap and 64MB offheap memory [pid: 1] (Linux 7.2.12-orbstack-00394-gbecdd6130068 aarch64, Eclipse Adoptium 21.0.13.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file /spec/BuildRunExecutor.tla
+Parsing file /tmp/Naturals.tla
+Parsing file /tmp/Sequences.tla
+Parsing file /tmp/FiniteSets.tla
+Parsing file /tmp/TLC.tla
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module BuildRunExecutor
+Starting... (2026-12-16 16:25:21)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-16 16:25:21.
+Error: Invariant OneExecutor is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ lbr = [null |-> TRUE]
+/\ pc = "idle"
+/\ lrun = 0
+/\ exLog = <<<<>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 0
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 0
+
+State 2: <SyncBr line 147, col 5 to line 151, col 87 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "idle"
+/\ lrun = 0
+/\ exLog = <<<<>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {99}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 1
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 0
+
+State 3: <Dequeue line 201, col 5 to line 206, col 86 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "get"
+/\ lrun = 0
+/\ exLog = <<<<>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 1
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 99
+
+State 4: <Get line 216, col 5 to line 224, col 87 of module BuildRunExecutor>
+/\ lbr = [ rv |-> 1,
+  canceled |-> FALSE,
+  spec |-> FALSE,
+  exec |-> 0,
+  trName |-> 0,
+  completed |-> FALSE,
+  cond |-> "None" ]
+/\ pc = "create"
+/\ lrun = 0
+/\ exLog = <<<<>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 1
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 99
+
+State 5: <CreateBranch line 238, col 5 to line 248, col 63 of module BuildRunExecutor>
+/\ lbr = [ rv |-> 1,
+  canceled |-> FALSE,
+  spec |-> FALSE,
+  exec |-> 0,
+  trName |-> 0,
+  completed |-> FALSE,
+  cond |-> "None" ]
+/\ pc = "createEx"
+/\ lrun = 0
+/\ exLog = <<<<>>, <<>>, <<>>>>
+/\ amb = 0
+/\ sfail = 0
+/\ lrv = 2
+/\ queue = {}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 1
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 99
+
+State 6: <CreateEx line 252, col 5 to line 264, col 58 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "idle"
+/\ lrun = 0
+/\ exLog = <<<<[st |-> "Pending", cancelReq |-> FALSE, prog |-> 0]>>, <<>>, <<>>>>
+/\ amb = 1
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {99}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 1
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 0
+
+State 7: <Dequeue line 201, col 5 to line 206, col 86 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "get"
+/\ lrun = 0
+/\ exLog = <<<<[st |-> "Pending", cancelReq |-> FALSE, prog |-> 0]>>, <<>>, <<>>>>
+/\ amb = 1
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 1
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 99
+
+State 8: <SyncBr line 147, col 5 to line 151, col 87 of module BuildRunExecutor>
+/\ lbr = [null |-> TRUE]
+/\ pc = "get"
+/\ lrun = 0
+/\ exLog = <<<<[st |-> "Pending", cancelReq |-> FALSE, prog |-> 0]>>, <<>>, <<>>>>
+/\ amb = 1
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 2
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 99
+
+State 9: <Get line 216, col 5 to line 224, col 87 of module BuildRunExecutor>
+/\ lbr = [ rv |-> 2,
+  canceled |-> FALSE,
+  spec |-> TRUE,
+  exec |-> 0,
+  trName |-> 0,
+  completed |-> FALSE,
+  cond |-> "None" ]
+/\ pc = "create"
+/\ lrun = 0
+/\ exLog = <<<<[st |-> "Pending", cancelReq |-> FALSE, prog |-> 0]>>, <<>>, <<>>>>
+/\ amb = 1
+/\ sfail = 0
+/\ lrv = 0
+/\ queue = {}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 2
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 99
+
+State 10: <CreateBranch line 238, col 5 to line 248, col 63 of module BuildRunExecutor>
+/\ lbr = [ rv |-> 2,
+  canceled |-> FALSE,
+  spec |-> TRUE,
+  exec |-> 0,
+  trName |-> 0,
+  completed |-> FALSE,
+  cond |-> "None" ]
+/\ pc = "createEx"
+/\ lrun = 0
+/\ exLog = <<<<[st |-> "Pending", cancelReq |-> FALSE, prog |-> 0]>>, <<>>, <<>>>>
+/\ amb = 1
+/\ sfail = 0
+/\ lrv = 2
+/\ queue = {}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 2
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 99
+
+State 11: <CreateEx line 252, col 5 to line 264, col 58 of module BuildRunExecutor>
+/\ lbr = [ rv |-> 2,
+  canceled |-> FALSE,
+  spec |-> TRUE,
+  exec |-> 0,
+  trName |-> 0,
+  completed |-> FALSE,
+  cond |-> "None" ]
+/\ pc = "record"
+/\ lrun = 2
+/\ exLog = << <<[st |-> "Pending", cancelReq |-> FALSE, prog |-> 0]>>,
+   <<[st |-> "Pending", cancelReq |-> FALSE, prog |-> 0]>>,
+   <<>> >>
+/\ amb = 1
+/\ sfail = 0
+/\ lrv = 2
+/\ queue = {}
+/\ exSeen = <<0, 0, 0>>
+/\ crashes = 0
+/\ brSeen = 2
+/\ brLog = << [ rv |-> 1,
+     canceled |-> FALSE,
+     spec |-> FALSE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ],
+   [ rv |-> 2,
+     canceled |-> FALSE,
+     spec |-> TRUE,
+     exec |-> 0,
+     trName |-> 0,
+     completed |-> FALSE,
+     cond |-> "None" ] >>
+/\ key = 99
+
+267 states generated, 161 distinct states found, 22 states left on queue.
+The depth of the complete state graph search is 22.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 4 and the 95th percentile is 3).
+Finished in 00s at (2026-12-16 16:25:21)

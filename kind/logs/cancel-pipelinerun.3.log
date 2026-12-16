@@ -1,0 +1,4 @@
+17:31:26 running: BuildRun Unknown Running, PipelineRun/br-mspws Unknown Running
+17:31:26 BuildRun False BuildRunCanceled | PipelineRun br-mspws Unknown Running spec.status= | TaskRuns Running Succeeded 
+17:32:09 BuildRun False BuildRunCanceled | PipelineRun br-mspws True Succeeded spec.status= | TaskRuns Succeeded Succeeded 
+build log: 
