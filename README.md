@@ -2,7 +2,7 @@
 
 An experiment in finding defects in the Shipwright Build controller with TLA+,
 the same way as [gecube/flux-tla](https://github.com/gecube/flux-tla),
-[gecube/ack-tla](https://github.com/gecube/ack-tla) and kargo-tla: model the
+[gecube/ack-tla](https://github.com/gecube/ack-tla) and [gecube/kargo-tla](https://github.com/gecube/kargo-tla): model the
 code, let TLC look for the interleavings that break it, then check each
 finding against the real code (Go tests that drive the real `Reconcile`) and
 on a kind cluster running released Shipwright and Tekton.
